@@ -1,9 +1,19 @@
 {
-  "lastUpdate": "2026-12-09T00:25:01.959Z",
+  "lastUpdate": "2026-12-10T01:56:42.176Z",
   "source": "Lonjas oficiales de España",
   "lonjas": {
     "albacete": {
       "cotizaciones": [
+        {
+          "fecha": "2026-12-03",
+          "precios": {
+            "comuna": 5.35,
+            "largueta": 5.7,
+            "marcona": 6.4,
+            "guara": 5.45,
+            "ecologica": 8
+          }
+        },
         {
           "fecha": "2026-11-05",
           "precios": {
@@ -1380,6 +1390,17 @@
     },
     "murcia": {
       "cotizaciones": [
+        {
+          "fecha": "2026-12-03",
+          "precios": {
+            "comuna": 5.36,
+            "largueta": 5.72,
+            "marcona": 6.32,
+            "ferragnes": 5.48,
+            "guara": 5.46,
+            "ecologica": 7.97
+          }
+        },
         {
           "fecha": "2026-11-05",
           "precios": {
@@ -3218,6 +3239,17 @@
     "reus": {
       "cotizaciones": [
         {
+          "fecha": "2026-12-07",
+          "precios": {
+            "comuna": 5,
+            "largueta": 5.5,
+            "marcona": 5.95,
+            "guara": 5.3,
+            "lauranne": 5.25,
+            "ecologica": 7.3
+          }
+        },
+        {
           "fecha": "2026-09-14",
           "precios": {
             "comuna": 4.95,
@@ -4509,6 +4541,15 @@
     },
     "cordoba": {
       "cotizaciones": [
+        {
+          "fecha": "2026-12-01",
+          "precios": {
+            "comuna": 5.35,
+            "belona": 5.8,
+            "soleta": 5.6,
+            "lauranne": 5.51
+          }
+        },
         {
           "fecha": "2026-11-03",
           "precios": {

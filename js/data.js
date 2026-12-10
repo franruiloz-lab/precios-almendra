@@ -58,32 +58,32 @@ let LAST_UPDATE_DATE = null;
 // Datos de fallback (usados si no se puede cargar el JSON)
 const FALLBACK_DATA = {
     albacete: {
-        meses: ["Nov 25","Dic 25","Ene 26","Feb 26","Mar 26","Abr 26","May 26","Jun 26","Jul 26","Ago 26","Sep 26","Nov 26"],
-        comuna:   [5.10, 5.60, 5.10, 5.10, 5.10, 5.10, 5.10, 5.10, 5.10, 5.35, 5.40, 5.35],
-        marcona: [6.10, 7.35, 6.10, 6.10, 6.10, 6.10, 6.10, 6.10, 6.10, null, 6.40, 6.40],
-        largueta: [5.55, 6.15, 5.55, 5.55, 5.55, 5.55, 5.55, 5.55, 5.55, null, 5.65, 5.70],
-        guara:    [5.20, 5.80, 5.20, 5.20, 5.20, 5.20, 5.20, 5.20, 5.20, 5.45, 5.50, 5.45]
+        meses: ["Dic 25","Ene 26","Feb 26","Mar 26","Abr 26","May 26","Jun 26","Jul 26","Ago 26","Sep 26","Nov 26","Dic 26"],
+        comuna:   [5.60, 5.10, 5.10, 5.10, 5.10, 5.10, 5.10, 5.10, 5.35, 5.40, 5.35, 5.35],
+        marcona: [7.35, 6.10, 6.10, 6.10, 6.10, 6.10, 6.10, 6.10, null, 6.40, 6.40, 6.40],
+        largueta: [6.15, 5.55, 5.55, 5.55, 5.55, 5.55, 5.55, 5.55, null, 5.65, 5.70, 5.70],
+        guara:    [5.80, 5.20, 5.20, 5.20, 5.20, 5.20, 5.20, 5.20, 5.45, 5.50, 5.45, 5.45]
     },
     murcia: {
-        meses: ["Nov 25","Dic 25","Ene 26","Feb 26","Mar 26","Abr 26","May 26","Jun 26","Jul 26","Ago 26","Sep 26","Nov 26"],
-        comuna:   [5.65, 5.50, 5.06, 5.01, 4.99, 4.99, 5.03, 5.06, 5.06, 5.16, 5.32, 5.38],
-        marcona: [7.40, 7.25, 6.09, 6.06, 6.06, 6.06, 6.12, 6.12, 6.13, 6.18, 6.28, 6.32],
-        largueta: [6.20, 6.05, 5.57, 5.50, 5.47, 5.47, 5.50, 5.51, 5.50, 5.58, 5.67, 5.72],
-        guara:    [5.85, 5.70, 5.16, 5.11, 5.08, 5.09, 5.14, 5.16, 5.18, 5.27, 5.44, 5.49]
+        meses: ["Dic 25","Ene 26","Feb 26","Mar 26","Abr 26","May 26","Jun 26","Jul 26","Ago 26","Sep 26","Nov 26","Dic 26"],
+        comuna:   [5.50, 5.06, 5.01, 4.99, 4.99, 5.03, 5.06, 5.06, 5.16, 5.32, 5.38, 5.36],
+        marcona: [7.25, 6.09, 6.06, 6.06, 6.06, 6.12, 6.12, 6.13, 6.18, 6.28, 6.32, 6.32],
+        largueta: [6.05, 5.57, 5.50, 5.47, 5.47, 5.50, 5.51, 5.50, 5.58, 5.67, 5.72, 5.72],
+        guara:    [5.70, 5.16, 5.11, 5.08, 5.09, 5.14, 5.16, 5.18, 5.27, 5.44, 5.49, 5.46]
     },
     reus: {
-        meses: ["Nov 25","Dic 25","Ene 26","Feb 26","Mar 26","Abr 26","May 26","Jun 26","Jul 26","Ago 26","Sep 26","Nov 26"],
-        comuna:   [4.70, 5.70, 4.70, 4.65, 4.65, 4.65, 4.60, 4.55, null, 4.95, 4.95, null],
-        marcona: [5.75, 7.45, 5.75, 5.70, 5.70, 5.70, 5.60, 5.55, null, null, null, null],
-        largueta: [5.30, 6.25, 5.30, 5.25, 5.25, 5.25, 5.25, 5.15, null, null, null, null],
-        guara:    [5.00, 5.90, 4.95, 4.90, 4.90, 4.90, 4.90, 4.85, null, 5.15, 5.25, null]
+        meses: ["Dic 25","Ene 26","Feb 26","Mar 26","Abr 26","May 26","Jun 26","Jul 26","Ago 26","Sep 26","Nov 26","Dic 26"],
+        comuna:   [5.70, 4.70, 4.65, 4.65, 4.65, 4.60, 4.55, null, 4.95, 4.95, null, 5.00],
+        marcona: [7.45, 5.75, 5.70, 5.70, 5.70, 5.60, 5.55, null, null, null, null, 5.95],
+        largueta: [6.25, 5.30, 5.25, 5.25, 5.25, 5.25, 5.15, null, null, null, null, 5.50],
+        guara:    [5.90, 4.95, 4.90, 4.90, 4.90, 4.90, 4.85, null, 5.15, 5.25, null, 5.30]
     },
     cordoba: {
-        meses: ["Nov 25","Dic 25","Ene 26","Feb 26","Mar 26","Abr 26","May 26","Jun 26","Jul 26","Ago 26","Sep 26","Nov 26"],
-        comuna:   [5.60, 5.45, 5.15, 5.15, 5.05, 5.05, 5.05, 5.05, null, 5.25, 5.35, 5.35],
-        marcona: [7.30, 7.15, null, null, null, null, null, null, null, null, null, null],
-        largueta: [6.15, 6.00, null, null, null, null, null, null, null, null, null, null],
-        guara:    [5.80, 5.65, 5.35, 5.35, 5.25, 5.25, 5.25, 5.25, null, null, null, 5.55]
+        meses: ["Dic 25","Ene 26","Feb 26","Mar 26","Abr 26","May 26","Jun 26","Jul 26","Ago 26","Sep 26","Nov 26","Dic 26"],
+        comuna:   [5.45, 5.15, 5.15, 5.05, 5.05, 5.05, 5.05, null, 5.25, 5.35, 5.35, 5.35],
+        marcona: [7.15, null, null, null, null, null, null, null, null, null, null, null],
+        largueta: [6.00, null, null, null, null, null, null, null, null, null, null, null],
+        guara:    [5.65, 5.35, 5.35, 5.25, 5.25, 5.25, 5.25, null, null, null, 5.55, null]
     }
 };
 
@@ -235,5 +235,5 @@ function getLastUpdate() {
                        'julio', 'agosto', 'septiembre', 'octubre', 'noviembre', 'diciembre'];
         return `${d.getDate()} de ${meses[d.getMonth()]} de ${d.getFullYear()}`;
     }
-    return '9 de diciembre de 2026'; // fallback date
+    return '10 de diciembre de 2026'; // fallback date
 }
